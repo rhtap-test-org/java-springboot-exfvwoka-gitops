@@ -12,5 +12,5 @@ spec:
   template:
     spec:
       containers:
-        - image: quay.io/tsscui/java-springboot-exfvwoka:fb6d6042858a4cdfebd044a3d18627b59af856c0@sha256:3187da5f34769d480013b3ea92ffbc6002ee70a7e54f5060d05e365736bd09c5
+        - image: quay.io/tsscui/java-springboot-exfvwoka:3faba0f6f7eafd57391c83c93beccab4eb4b9da0@sha256:feaab7352056b27fb89fed2bf2bf8ecd4103209aa924057cc80cf60298628364
           name: container-image
